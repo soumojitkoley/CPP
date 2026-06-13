@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "stack": "cpp",
+    "xutility": "cpp",
+    "iostream": "cpp"
+  }
+}
